@@ -1,0 +1,17 @@
+# Build output
+build/
+*.bin
+*.elf
+*.map
+*.hex
+
+# Arduino / PlatformIO
+.pio/
+.pioenvs/
+.vscode/
+*.log
+
+# OS noise
+Thumbs.db
+desktop.ini
+.DS_Store
